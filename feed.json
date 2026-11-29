@@ -1,12 +1,12 @@
 {
   "rows": [
     {
-      "detail": "Weekly limit: 27% used",
+      "detail": "Weekly limit: 28% used",
       "name": "Muse",
-      "pctLeft": 73,
+      "pctLeft": 72,
       "plan": "Power",
       "resets": "Resets Thu Dec 3, 10:26 AM PT",
-      "stamp": "Live \u00b7 Nov 28, 7:42 PM"
+      "stamp": "Live \u00b7 Nov 28, 8:42 PM"
     },
     {
       "detail": "Weekly limit: 10% used",
@@ -14,7 +14,7 @@
       "pctLeft": 90,
       "plan": "Ultra",
       "resets": "Resets Wed Dec 2, 10:00 PM PT",
-      "stamp": "Reported Nov 28, 7:42 PM"
+      "stamp": "Reported Nov 28, 8:42 PM"
     },
     {
       "detail": "5-hour limit: 100% left \u00b7 Weekly: 100% left",
@@ -33,5 +33,5 @@
       "stamp": "Reported Nov 28, 2:43 PM"
     }
   ],
-  "updated": "2026-11-28T19:42:35-08:00"
+  "updated": "2026-11-28T20:42:32-08:00"
 }
