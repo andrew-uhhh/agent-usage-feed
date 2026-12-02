@@ -1,20 +1,20 @@
 {
   "rows": [
     {
-      "detail": "Weekly limit: 57% used",
+      "detail": "Weekly limit: 58% used",
       "name": "Muse",
-      "pctLeft": 43,
+      "pctLeft": 42,
       "plan": "Power",
       "resets": "Resets Thu Dec 3, 10:26 AM PT",
-      "stamp": "Live · Dec 2, 2:42 AM"
+      "stamp": "Live · Dec 2, 3:42 AM"
     },
     {
-      "detail": "Weekly limit: 38% used",
+      "detail": "Weekly limit: 40% used",
       "name": "Claude",
-      "pctLeft": 62,
+      "pctLeft": 60,
       "plan": "Ultra",
       "resets": "Resets Wed Dec 2, 10:00 PM PT",
-      "stamp": "Reported Dec 2, 2:42 AM"
+      "stamp": "Reported Dec 2, 3:42 AM"
     },
     {
       "detail": "5-hour limit: 100% left · Weekly: 100% left",
@@ -33,5 +33,5 @@
       "stamp": "Reported Dec 2, 2:43 AM"
     }
   ],
-  "updated": "2026-12-02T02:43:06-08:00"
+  "updated": "2026-12-02T03:42:27-08:00"
 }
