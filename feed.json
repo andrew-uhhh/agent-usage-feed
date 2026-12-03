@@ -6,15 +6,15 @@
       "pctLeft": 35,
       "plan": "Power",
       "resets": "Resets Thu Dec 3, 10:26 AM PT",
-      "stamp": "Live · Dec 3, 1:42 AM"
+      "stamp": "Live · Dec 3, 2:42 AM"
     },
     {
-      "detail": "Weekly limit: 24% used",
+      "detail": "Weekly limit: 28% used",
       "name": "Claude",
-      "pctLeft": 76,
+      "pctLeft": 72,
       "plan": "Ultra",
       "resets": "Resets Wed Dec 9, 10:00 PM PT",
-      "stamp": "Reported Dec 3, 1:42 AM"
+      "stamp": "Reported Dec 3, 2:42 AM"
     },
     {
       "detail": "5-hour limit: 100% left · Weekly: 100% left",
@@ -33,5 +33,5 @@
       "stamp": "Reported Dec 2, 8:44 PM"
     }
   ],
-  "updated": "2026-12-03T01:42:44-08:00"
+  "updated": "2026-12-03T02:42:34-08:00"
 }
