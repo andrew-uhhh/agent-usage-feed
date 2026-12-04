@@ -25,13 +25,13 @@
       "stamp": "Reported Dec 1, 8:43 AM"
     },
     {
-      "detail": "5-hour window: 0% used · Weekly: 1% used",
+      "detail": "5-hour window: 5% used · Weekly: 1% used",
       "name": "Gemini",
       "pctLeft": 99,
       "plan": "AI Plus",
       "resets": "Weekly resets Mon Dec 7, 8:48 AM PT",
-      "stamp": "Reported Dec 3, 8:43 AM"
+      "stamp": "Reported Dec 3, 8:45 PM"
     }
   ],
-  "updated": "2026-12-03T20:42:38-08:00"
+  "updated": "2026-12-03T20:45:40-08:00"
 }
