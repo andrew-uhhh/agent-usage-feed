@@ -1,23 +1,23 @@
 {
   "rows": [
     {
-      "detail": "Weekly limit: 59% used",
+      "detail": "Weekly limit: 60% used",
       "name": "Muse",
-      "pctLeft": 41,
+      "pctLeft": 40,
       "plan": "Power",
       "resets": "Resets Thu Dec 10, 10:26 AM PT",
-      "stamp": "Live \u00b7 Dec 9, 11:42 AM"
+      "stamp": "Live · Dec 9, 12:42 PM"
     },
     {
-      "detail": "Weekly limit: 42% used",
+      "detail": "Weekly limit: 44% used",
       "name": "Claude",
-      "pctLeft": 58,
+      "pctLeft": 56,
       "plan": "Ultra",
       "resets": "Resets Wed Dec 9, 10:00 PM PT",
-      "stamp": "Reported Dec 9, 11:42 AM"
+      "stamp": "Reported Dec 9, 12:42 PM"
     },
     {
-      "detail": "5-hour limit: 100% left \u00b7 Weekly: 100% left",
+      "detail": "5-hour limit: 100% left · Weekly: 100% left",
       "name": "ChatGPT",
       "pctLeft": 100,
       "plan": "Plus, until Dec 1",
@@ -25,7 +25,7 @@
       "stamp": "Reported Dec 1, 8:43 AM"
     },
     {
-      "detail": "5-hour window: 0% used \u00b7 Weekly: 0% used",
+      "detail": "5-hour window: 0% used · Weekly: 0% used",
       "name": "Gemini",
       "pctLeft": 100,
       "plan": "AI Plus",
@@ -33,5 +33,5 @@
       "stamp": "Reported Dec 9, 8:43 AM"
     }
   ],
-  "updated": "2026-12-09T11:42:55-08:00"
+  "updated": "2026-12-09T12:42:24-08:00"
 }
