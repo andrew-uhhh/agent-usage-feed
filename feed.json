@@ -6,7 +6,7 @@
       "pctLeft": 95,
       "plan": "Power",
       "resets": "Resets Thu Dec 17, 10:26 AM PT",
-      "stamp": "Live · Dec 12, 9:42 AM"
+      "stamp": "Live · Dec 12, 10:42 AM"
     },
     {
       "detail": "Weekly limit: 68% used",
@@ -14,7 +14,7 @@
       "pctLeft": 32,
       "plan": "Ultra",
       "resets": "Resets Wed Dec 16, 10:00 PM PT",
-      "stamp": "Reported Dec 12, 9:42 AM"
+      "stamp": "Reported Dec 12, 10:42 AM"
     },
     {
       "detail": "5-hour limit: 100% left · Weekly: 100% left",
@@ -33,5 +33,5 @@
       "stamp": "Reported Dec 12, 8:43 AM"
     }
   ],
-  "updated": "2026-12-12T09:42:12-08:00"
+  "updated": "2026-12-12T10:42:18-08:00"
 }
