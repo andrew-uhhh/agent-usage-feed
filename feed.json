@@ -17,21 +17,21 @@
       "stamp": "Reported Dec 15, 8:42 PM"
     },
     {
-      "detail": "5-hour limit: 100% left · Weekly: 99% left",
+      "detail": "5-hour limit: 95% left · Weekly: 98% left",
       "name": "ChatGPT",
-      "pctLeft": 100,
+      "pctLeft": 95,
       "plan": "Plus, until Dec 1",
       "resets": "Weekly resets Sat Jan 2, 9:20 PM PT",
-      "stamp": "Reported Dec 27, 8:42 AM"
+      "stamp": "Reported Dec 27, 2:42 PM"
     },
     {
-      "detail": "5-hour window: 0% used · Weekly: 0% used",
+      "detail": "5-hour window: 8% used · Weekly: 0% used",
       "name": "Gemini",
       "pctLeft": 100,
       "plan": "AI Plus",
       "resets": "Weekly resets Mon Dec 28, 8:48 AM PT",
-      "stamp": "Reported Dec 27, 8:42 AM"
+      "stamp": "Reported Dec 27, 2:42 PM"
     }
   ],
-  "updated": "2026-12-27T10:41:41-08:00"
+  "updated": "2026-12-27T14:42:27-08:00"
 }
