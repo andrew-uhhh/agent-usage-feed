@@ -6,7 +6,7 @@
       "pctLeft": 96,
       "plan": "Power",
       "resets": "Resets Thu Jan 7, 10:59 AM PT",
-      "stamp": "Live \u00b7 Jan 1, 2:43 AM"
+      "stamp": "Live · Jan 1, 2:43 AM"
     },
     {
       "detail": "Weekly limit: 68% used",
@@ -17,15 +17,15 @@
       "stamp": "Reported Dec 15, 8:42 PM"
     },
     {
-      "detail": "5-hour limit: 100% left \u00b7 Weekly: 100% left",
+      "detail": "5-hour limit: 100% left · Weekly: 95% left",
       "name": "ChatGPT",
       "pctLeft": 100,
       "plan": "Plus, until Dec 1",
-      "resets": "Weekly resets Thu Jan 7, 8:42 PM PT",
-      "stamp": "Reported Dec 31, 8:43 PM"
+      "resets": "Weekly resets Thu Jan 7, 9:32 PM PT",
+      "stamp": "Reported Jan 1, 2:44 AM"
     },
     {
-      "detail": "5-hour window: 8% used \u00b7 Weekly: 0% used",
+      "detail": "5-hour window: 8% used · Weekly: 0% used",
       "name": "Gemini",
       "pctLeft": 100,
       "plan": "AI Plus",
@@ -33,5 +33,5 @@
       "stamp": "Reported Dec 27, 2:42 PM"
     }
   ],
-  "updated": "2027-01-01T02:43:09-08:00"
+  "updated": "2027-01-01T02:44:44-08:00"
 }
