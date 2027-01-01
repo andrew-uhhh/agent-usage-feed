@@ -1,12 +1,12 @@
 {
   "rows": [
     {
-      "detail": "Weekly limit: 2% used",
+      "detail": "Weekly limit: 3% used",
       "name": "Muse",
-      "pctLeft": 98,
+      "pctLeft": 97,
       "plan": "Power",
       "resets": "Resets Thu Jan 7, 10:59 AM PT",
-      "stamp": "Live · Dec 31, 8:42 PM"
+      "stamp": "Live · Dec 31, 9:43 PM"
     },
     {
       "detail": "Weekly limit: 68% used",
@@ -33,5 +33,5 @@
       "stamp": "Reported Dec 27, 2:42 PM"
     }
   ],
-  "updated": "2026-12-31T20:43:12-08:00"
+  "updated": "2026-12-31T21:43:31-08:00"
 }
