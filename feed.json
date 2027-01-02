@@ -17,12 +17,12 @@
       "stamp": "Reported Dec 15, 8:42 PM"
     },
     {
-      "detail": "5-hour limit: 100% left · Weekly: 95% left",
+      "detail": "5-hour limit: 100% left · Weekly: 94% left",
       "name": "ChatGPT",
       "pctLeft": 100,
       "plan": "Plus, until Dec 1",
       "resets": "Weekly resets Thu Jan 7, 9:32 PM PT",
-      "stamp": "Reported Jan 1, 8:43 PM"
+      "stamp": "Reported Jan 2, 2:43 AM"
     },
     {
       "detail": "5-hour window: 8% used · Weekly: 0% used",
@@ -33,5 +33,5 @@
       "stamp": "Reported Dec 27, 2:42 PM"
     }
   ],
-  "updated": "2027-01-02T02:42:54-08:00"
+  "updated": "2027-01-02T02:43:30-08:00"
 }
